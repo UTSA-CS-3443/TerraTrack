@@ -1,0 +1,11 @@
+plant_id,user_id,care_id,name,sunlight,placement,notes,photo_path
+b6ea2c37-4141-4164-a4ca-738e816995ac,eb380ffc-7b87-4d0a-87f4-e708a445fedc,1,kitchen pothos,Medium indirect,kitchen,its getting on in years,
+67e3d460-40ca-4825-82b8-81a0f4778da0,48e10505-ba3b-44ba-9b22-01c7d2a1bbd5,Bird of Paradise,wth,Low indirect,,,
+1040c60d-77b4-482e-92d4-adc777618521,48e10505-ba3b-44ba-9b22-01c7d2a1bbd5,3,spider,Low indirect,,,
+46625d39-5bee-4008-b292-466a54a394d0,48e10505-ba3b-44ba-9b22-01c7d2a1bbd5,5,heckyea,Low indirect,bathroom,,
+5aeab935-dcb7-447e-a624-270961ec69cc,48e10505-ba3b-44ba-9b22-01c7d2a1bbd5,custom:Birds of Paradise,hello,Low indirect,dining table,,
+d7fa6890-2f7d-4464-a333-aa98af3c697d,eb380ffc-7b87-4d0a-87f4-e708a445fedc,2,plant5,Low indirect,outside,,
+0e506b58-5b3d-4af2-a692-d681df5ee1ce,a17ced97-34eb-4dcd-8c6c-6df60496e019,5,plant 2,Bright indirect,Patio,,
+9adbfd1c-facb-4bde-a367-a84fcf2218bc,a17ced97-34eb-4dcd-8c6c-6df60496e019,1,plant 3,Low indirect,Bedroom,,
+f742031c-f51b-406e-8f59-989adb1e1380,a17ced97-34eb-4dcd-8c6c-6df60496e019,34,plant 4,Direct sun,Garden,,
+efedea81-7308-4816-850e-c9d5c2ca0f21,a17ced97-34eb-4dcd-8c6c-6df60496e019,3,plant 1,Medium indirect,Balcony,,
