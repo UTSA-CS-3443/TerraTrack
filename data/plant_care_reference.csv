@@ -1,0 +1,101 @@
+care_id,common_name,scientific_name,light,soil,watering_guidance,temperature_f_min,temperature_f_max,humidity,pet_safety,notes
+1,Golden Pothos,Epipremnum aureum,Bright indirect to low,Well-draining,Water when top 1-2 inches dry,65,85,Average,Toxic if ingested,Avoid harsh afternoon sun
+2,Snake Plant,Dracaena trifasciata,Indirect to low,Succulent mix,Allow soil to dry thoroughly,60,85,Low to average,Toxic if ingested,Avoid overwatering
+3,Spider Plant,Chlorophytum comosum,Bright indirect,Well-draining,Water when top inch dry,60,80,Average,Generally non-toxic to cats and dogs,Monitor leaf tips
+4,Peace Lily,Spathiphyllum spp.,Medium indirect,Moisture retentive,Water when top inch starts to dry,65,85,Higher,Toxic if ingested,Avoid soggy soil
+5,Monstera,Monstera deliciosa,Bright indirect,Chunky aroid mix,Water when top 1-2 inches dry,65,85,Moderate to high,Toxic if ingested,Provide climbing support
+6,Heartleaf Philodendron,Philodendron hederaceum,Bright indirect to medium,Chunky aroid mix,Water when top inch dry,65,85,Average to higher,Toxic if ingested,Provide a support or trailing space
+7,Brasil Philodendron,Philodendron hederaceum Brasil,Bright indirect,Chunky aroid mix,Water when top inch dry,65,85,Average to higher,Toxic if ingested,Variegation benefits from indirect light
+8,Philodendron Birkin,Philodendron Birkin,Bright indirect,Chunky aroid mix,Water when top inch dry,65,85,Average to higher,Toxic if ingested,Avoid harsh direct sunlight
+9,Philodendron Xanadu,Thaumatophyllum xanadu,Bright indirect,Well-draining aroid mix,Water when top 1-2 inches dry,65,85,Moderate,Toxic if ingested,Allow room for spreading leaves
+10,Split Leaf Philodendron,Thaumatophyllum bipinnatifidum,Bright indirect,Well-draining aroid mix,Water when top 1-2 inches dry,65,85,Moderate,Toxic if ingested,Can grow quite large
+11,Neon Pothos,Epipremnum aureum Neon,Bright indirect,Well-draining,Water when top 1-2 inches dry,65,85,Average,Toxic if ingested,Bright indirect light maintains color
+12,Marble Queen Pothos,Epipremnum aureum Marble Queen,Bright indirect,Well-draining,Water when top 1-2 inches dry,65,85,Average,Toxic if ingested,Variegated leaves need adequate light
+13,Satin Pothos,Scindapsus pictus,Bright indirect,Chunky well-draining mix,Water when top 1-2 inches dry,65,85,Moderate,Toxic if ingested,Avoid direct afternoon sun
+14,Cebu Blue Pothos,Epipremnum pinnatum Cebu Blue,Bright indirect,Chunky aroid mix,Water when top 1-2 inches dry,65,85,Moderate,Toxic if ingested,Climbing support can encourage mature leaves
+15,Pearls and Jade Pothos,Epipremnum aureum Pearls and Jade,Bright indirect,Well-draining,Water when top 1-2 inches dry,65,85,Average,Toxic if ingested,Protect variegation from direct sun
+16,ZZ Plant,Zamioculcas zamiifolia,Low to bright indirect,Well-draining,Allow soil to dry thoroughly,60,85,Low to average,Toxic if ingested,Tolerates lower light
+17,Raven ZZ Plant,Zamioculcas zamiifolia Raven,Low to bright indirect,Well-draining,Allow soil to dry thoroughly,60,85,Low to average,Toxic if ingested,New leaves emerge green then darken
+18,Aloe Vera,Aloe vera,Bright light with some direct sun,Cactus succulent mix,Allow soil to dry thoroughly,60,85,Low,Toxic to cats and dogs if ingested,Avoid standing water
+19,Jade Plant,Crassula ovata,Bright light with some direct sun,Cactus succulent mix,Allow soil to dry thoroughly,60,85,Low,Toxic to cats and dogs if ingested,Rotate for even growth
+20,Echeveria,Echeveria spp.,Bright light with direct sun,Gritty succulent mix,Allow soil to dry thoroughly,60,85,Low,Generally non-toxic to cats and dogs,Avoid water collecting in rosette
+21,Haworthia,Haworthiopsis attenuata,Bright indirect,Gritty succulent mix,Allow soil to dry thoroughly,60,85,Low,Generally non-toxic to cats and dogs,Protect from harsh afternoon sun
+22,Burros Tail,Sedum morganianum,Bright indirect to gentle sun,Cactus succulent mix,Allow soil to dry thoroughly,60,85,Low,Generally non-toxic to cats and dogs,Leaves detach easily
+23,String of Pearls,Curio rowleyanus,Bright indirect with gentle sun,Gritty succulent mix,Allow soil to dry thoroughly,60,80,Low,Toxic if ingested,Avoid overwatering trailing stems
+24,String of Hearts,Ceropegia woodii,Bright indirect with gentle sun,Well-draining succulent mix,Water when most soil is dry,60,85,Low to average,Generally non-toxic to cats and dogs,Protect tubers from soggy soil
+25,Panda Plant,Kalanchoe tomentosa,Bright light,Cactus succulent mix,Allow soil to dry thoroughly,60,85,Low,Toxic to cats and dogs if ingested,Avoid wetting fuzzy leaves
+26,Flaming Katy,Kalanchoe blossfeldiana,Bright indirect with some sun,Well-draining,Water when top 1-2 inches dry,60,80,Average,Toxic to cats and dogs if ingested,Remove spent flowers
+27,Christmas Cactus,Schlumbergera truncata,Bright indirect,Well-draining organic mix,Water when top inch dry,60,80,Moderate,Generally non-toxic to cats and dogs,Avoid extreme temperature changes
+28,Easter Cactus,Rhipsalidopsis gaertneri,Bright indirect,Well-draining organic mix,Water when top inch dry,60,80,Moderate,Generally non-toxic to cats and dogs,Avoid prolonged dry spells
+29,Barrel Cactus,Ferocactus spp.,Direct sun to very bright light,Gritty cactus mix,Allow soil to dry thoroughly,60,90,Low,Species dependent; spines pose injury risk,Use care around spines
+30,Bunny Ear Cactus,Opuntia microdasys,Bright direct sun,Gritty cactus mix,Allow soil to dry thoroughly,60,90,Low,Spines and glochids pose injury risk,Avoid touching fine glochids
+31,African Violet,Streptocarpus ionanthus,Bright indirect,Light moisture retentive mix,Water when surface starts to dry,65,80,Moderate to higher,Generally non-toxic to cats and dogs,Avoid wetting leaves with cold water
+32,Boston Fern,Nephrolepis exaltata,Bright indirect,Moisture retentive well-draining,Keep lightly moist; avoid waterlogging,60,80,Higher,Generally non-toxic to cats and dogs,Dry air can brown fronds
+33,Birds Nest Fern,Asplenium nidus,Medium to bright indirect,Moisture retentive well-draining,Water when surface starts to dry,65,80,Higher,Generally non-toxic to cats and dogs,Avoid water sitting in crown
+34,Maidenhair Fern,Adiantum raddianum,Medium indirect,Moisture retentive,Keep evenly moist; avoid waterlogging,60,80,Higher,Generally non-toxic to cats and dogs,Sensitive to dry air
+35,Staghorn Fern,Platycerium bifurcatum,Bright indirect,Airy orchid or mounting medium,Water when mounting medium begins to dry,60,85,Moderate to higher,Generally non-toxic to cats and dogs,Provide good air circulation
+36,Button Fern,Pellaea rotundifolia,Medium to bright indirect,Well-draining,Water when top inch dry,60,80,Moderate,Generally non-toxic to cats and dogs,Avoid waterlogged roots
+37,Kimberly Queen Fern,Nephrolepis obliterata,Bright indirect,Moisture retentive well-draining,Keep lightly moist; avoid waterlogging,60,85,Moderate to higher,Generally non-toxic to cats and dogs,Tolerates somewhat drier air than Boston fern
+38,Areca Palm,Dypsis lutescens,Bright indirect,Well-draining,Water when top inch dry,65,85,Moderate to higher,Generally non-toxic to cats and dogs,Avoid cold drafts
+39,Parlor Palm,Chamaedorea elegans,Low to medium indirect,Well-draining,Water when top inch dry,65,80,Average to higher,Generally non-toxic to cats and dogs,Avoid strong direct sun
+40,Ponytail Palm,Beaucarnea recurvata,Bright light with some sun,Gritty well-draining,Allow soil to dry thoroughly,60,85,Low,Generally non-toxic to cats and dogs,Stores water in swollen trunk
+41,Kentia Palm,Howea forsteriana,Medium to bright indirect,Well-draining,Water when top 1-2 inches dry,60,85,Moderate,Generally non-toxic to cats and dogs,Slow growing palm
+42,Lady Palm,Rhapis excelsa,Medium indirect,Well-draining,Water when top inch dry,60,85,Moderate,Generally non-toxic to cats and dogs,Avoid prolonged direct sun
+43,Majesty Palm,Ravenea rivularis,Bright indirect,Moisture retentive well-draining,Keep lightly moist; avoid waterlogging,65,85,Higher,Generally non-toxic to cats and dogs,Needs strong indoor light
+44,Chinese Evergreen,Aglaonema commutatum,Low to bright indirect,Well-draining,Water when top 1-2 inches dry,65,85,Average to higher,Toxic if ingested,Avoid cold drafts
+45,Dieffenbachia,Dieffenbachia seguine,Medium to bright indirect,Well-draining,Water when top inch dry,65,85,Moderate,Toxic if ingested,Sap can irritate skin
+46,Rubber Plant,Ficus elastica,Bright indirect,Well-draining,Water when top 1-2 inches dry,60,85,Average,Toxic to cats and dogs if ingested,Wipe dust from leaves
+47,Fiddle Leaf Fig,Ficus lyrata,Bright indirect,Well-draining,Water when top 1-2 inches dry,65,85,Moderate,Toxic to cats and dogs if ingested,Avoid frequent relocation
+48,Weeping Fig,Ficus benjamina,Bright indirect,Well-draining,Water when top inch dry,60,85,Average,Toxic to cats and dogs if ingested,May drop leaves after changes
+49,Creeping Fig,Ficus pumila,Bright indirect,Well-draining moisture retentive,Water when top inch dry,60,85,Moderate to higher,Toxic to cats and dogs if ingested,Trailing or climbing growth
+50,Money Tree,Pachira aquatica,Bright indirect,Well-draining,Water when top 1-2 inches dry,65,85,Moderate,Generally non-toxic to cats and dogs,Avoid water collecting in cachepot
+51,Umbrella Plant,Schefflera arboricola,Medium to bright indirect,Well-draining,Water when top 1-2 inches dry,60,85,Average,Toxic if ingested,Pinch tips for bushier growth
+52,Dwarf Umbrella Tree,Heptapleurum arboricola,Bright indirect,Well-draining,Water when top 1-2 inches dry,60,85,Average,Toxic if ingested,Prune to control size
+53,Dracaena Marginata,Dracaena reflexa var. angustifolia,Medium to bright indirect,Well-draining,Water when top 1-2 inches dry,60,85,Average,Toxic to cats and dogs if ingested,Sensitive to mineral buildup
+54,Corn Plant,Dracaena fragrans,Low to bright indirect,Well-draining,Water when top 1-2 inches dry,60,85,Average,Toxic to cats and dogs if ingested,Avoid overwatering
+55,Lucky Bamboo,Dracaena sanderiana,Bright indirect,Well-draining or clean water culture,Keep roots moist; refresh water if grown in water,65,85,Average,Toxic to cats and dogs if ingested,Avoid direct sun
+56,Yucca Cane,Yucca gigantea,Bright light with some sun,Gritty well-draining,Allow soil to dry between waterings,60,85,Low,Toxic to cats and dogs if ingested,Needs strong light
+57,Cast Iron Plant,Aspidistra elatior,Low to medium indirect,Well-draining,Water when top 1-2 inches dry,55,85,Average,Generally non-toxic to cats and dogs,Tolerates low light
+58,Calathea Orbifolia,Goeppertia orbifolia,Medium indirect,Moisture retentive well-draining,Water when top inch begins to dry,65,80,Higher,Generally non-toxic to cats and dogs,Avoid mineral heavy water
+59,Rattlesnake Plant,Goeppertia insignis,Medium indirect,Moisture retentive well-draining,Water when top inch begins to dry,65,80,Higher,Generally non-toxic to cats and dogs,Avoid cold drafts
+60,Prayer Plant,Maranta leuconeura,Medium indirect,Moisture retentive well-draining,Keep lightly moist; avoid waterlogging,65,80,Higher,Generally non-toxic to cats and dogs,Leaves fold at night
+61,Stromanthe Triostar,Stromanthe sanguinea Triostar,Bright indirect,Moisture retentive well-draining,Water when top inch begins to dry,65,80,Higher,Generally non-toxic to cats and dogs,Avoid harsh direct sun
+62,Peacock Plant,Goeppertia makoyana,Medium indirect,Moisture retentive well-draining,Keep lightly moist; avoid waterlogging,65,80,Higher,Generally non-toxic to cats and dogs,Sensitive to dry air
+63,Alocasia Polly,Alocasia amazonica Polly,Bright indirect,Chunky moisture retentive aroid mix,Water when top inch begins to dry,65,85,Higher,Toxic if ingested,Can go dormant in low light
+64,Alocasia Zebrina,Alocasia zebrina,Bright indirect,Chunky moisture retentive aroid mix,Water when top inch begins to dry,65,85,Higher,Toxic if ingested,Needs good drainage
+65,Elephant Ear,Colocasia esculenta,Bright indirect to some sun,Rich moisture retentive mix,Keep evenly moist during active growth,65,90,Higher,Toxic if ingested unless properly prepared,Large leaves need ample room
+66,Syngonium Arrowhead Plant,Syngonium podophyllum,Medium to bright indirect,Chunky well-draining,Water when top inch dry,65,85,Moderate,Toxic if ingested,Can trail or climb
+67,Anthurium Flamingo Flower,Anthurium andraeanum,Bright indirect,Chunky aroid mix,Water when top inch dry,65,85,Higher,Toxic if ingested,Avoid direct midday sun
+68,Anthurium Clarinervium,Anthurium clarinervium,Bright indirect,Chunky aroid mix,Water when top inch dry,65,85,Higher,Toxic if ingested,Needs airy roots
+69,Hoya Carnosa,Hoya carnosa,Bright indirect,Chunky well-draining,Water when most soil is dry,60,85,Average to higher,Generally non-toxic to cats and dogs,Do not remove flower spurs
+70,Hoya Kerrii,Hoya kerrii,Bright indirect,Chunky well-draining,Water when most soil is dry,60,85,Average,Generally non-toxic to cats and dogs,Single leaf cuttings may not vine
+71,Hoya Pubicalyx,Hoya pubicalyx,Bright indirect,Chunky well-draining,Water when most soil is dry,60,85,Average to higher,Generally non-toxic to cats and dogs,Provide support for vines
+72,Wax Begonia,Begonia semperflorens cultorum,Bright indirect to gentle sun,Well-draining moisture retentive,Water when top inch dry,60,80,Average,Toxic to cats and dogs if ingested,Avoid wet soil
+73,Rex Begonia,Begonia rex cultorum,Bright indirect,Moisture retentive well-draining,Water when top inch begins to dry,65,80,Higher,Toxic to cats and dogs if ingested,Avoid wetting fuzzy leaves
+74,Polka Dot Begonia,Begonia maculata,Bright indirect,Well-draining moisture retentive,Water when top inch dry,65,80,Moderate to higher,Toxic to cats and dogs if ingested,Provide support for tall stems
+75,Peperomia Obtusifolia,Peperomia obtusifolia,Medium to bright indirect,Well-draining,Water when top 1-2 inches dry,65,80,Average,Generally non-toxic to cats and dogs,Avoid waterlogged soil
+76,Watermelon Peperomia,Peperomia argyreia,Bright indirect,Airy well-draining,Water when top inch dry,65,80,Moderate,Generally non-toxic to cats and dogs,Avoid soggy soil
+77,String of Turtles,Peperomia prostrata,Bright indirect,Airy well-draining,Water when top inch dry,65,80,Moderate,Generally non-toxic to cats and dogs,Fragile trailing stems
+78,Pilea Chinese Money Plant,Pilea peperomioides,Bright indirect,Well-draining,Water when top inch dry,60,80,Average,Generally non-toxic to cats and dogs,Rotate pot for even growth
+79,Aluminum Plant,Pilea cadierei,Medium to bright indirect,Well-draining moisture retentive,Water when top inch dry,60,80,Moderate,Generally non-toxic to cats and dogs,Pinch tips to encourage branching
+80,Fittonia Nerve Plant,Fittonia albivenis,Medium indirect,Moisture retentive well-draining,Keep lightly moist; avoid waterlogging,65,80,Higher,Generally non-toxic to cats and dogs,Wilts quickly when dry
+81,Polka Dot Plant,Hypoestes phyllostachya,Bright indirect,Well-draining moisture retentive,Water when top inch dry,65,80,Moderate,Generally non-toxic to cats and dogs,Pinch back leggy stems
+82,Croton,Codiaeum variegatum,Bright light with some sun,Well-draining,Water when top inch dry,65,85,Higher,Toxic if ingested,Needs strong light for leaf color
+83,Ti Plant,Cordyline fruticosa,Bright indirect,Well-draining moisture retentive,Water when top inch dry,65,85,Higher,Toxic to cats and dogs if ingested,Avoid cold drafts
+84,Tradescantia Zebrina,Tradescantia zebrina,Bright indirect with gentle sun,Well-draining,Water when top inch dry,60,85,Average,Can cause irritation; avoid ingestion,Pinch stems for fuller growth
+85,Purple Heart,Tradescantia pallida,Bright light with some sun,Well-draining,Water when top 1-2 inches dry,60,85,Average,Can cause irritation; avoid ingestion,More light supports purple color
+86,Inch Plant Nanouk,Tradescantia albiflora Nanouk,Bright indirect,Well-draining,Water when top inch dry,60,85,Average,Can cause irritation; avoid ingestion,Avoid prolonged wet foliage
+87,English Ivy,Hedera helix,Medium to bright indirect,Well-draining,Water when top inch dry,55,80,Moderate,Toxic if ingested,Monitor for spider mites
+88,Swedish Ivy,Plectranthus verticillatus,Medium to bright indirect,Well-draining,Water when top inch dry,60,80,Average,Generally non-toxic to cats and dogs,Pinch tips to encourage trailing growth
+89,Purple Shamrock,Oxalis triangularis,Bright indirect,Well-draining,Water when top inch dry during growth,60,80,Average,Toxic if ingested,May enter seasonal dormancy
+90,Cyclamen,Cyclamen persicum,Bright indirect,Well-draining moisture retentive,Water when surface begins to dry during growth,50,70,Average,Toxic if ingested,Prefers cool conditions
+91,Orchid Phalaenopsis,Phalaenopsis spp.,Bright indirect,Orchid bark mix,Water when bark approaches dry,65,85,Moderate to higher,Generally non-toxic to cats and dogs,Keep crown free of standing water
+92,Orchid Dendrobium,Dendrobium spp.,Bright indirect,Orchid bark mix,Water when bark approaches dry during growth,60,85,Moderate,Generally non-toxic to cats and dogs,Care varies by Dendrobium group
+93,Bromeliad Guzmania,Guzmania lingulata,Bright indirect,Airy bromeliad mix,Water lightly when mix begins to dry,65,85,Higher,Generally non-toxic to cats and dogs,Maintain airflow around rosette
+94,Bromeliad Neoregelia,Neoregelia carolinae,Bright indirect,Airy bromeliad mix,Water lightly when mix begins to dry,65,85,Higher,Generally non-toxic to cats and dogs,Avoid stagnant water in central cup
+95,Air Plant,Tillandsia ionantha,Bright indirect,No soil; mounted or open display,Soak or mist appropriately then dry fully,60,85,Moderate,Generally non-toxic to cats and dogs,Good airflow prevents rot
+96,Bird of Paradise,Strelitzia reginae,Bright light with some direct sun,Well-draining,Water when top 1-2 inches dry,65,85,Moderate,Toxic to cats and dogs if ingested,Needs very bright light indoors
+97,White Bird of Paradise,Strelitzia nicolai,Bright light with some direct sun,Well-draining,Water when top 1-2 inches dry,65,85,Moderate,Toxic to cats and dogs if ingested,Allow ample space for large leaves
+98,Dwarf Citrus Tree,Citrus spp.,Bright direct sun,Well-draining citrus mix,Water when top 1-2 inches dry,60,85,Moderate,Species dependent; some parts may irritate pets,Requires strong indoor light
+99,Meyer Lemon,Citrus x meyeri,Bright direct sun,Well-draining citrus mix,Water when top 1-2 inches dry,60,85,Moderate,Citrus parts may be toxic to pets,May need supplemental grow light
+100,Norfolk Island Pine,Araucaria heterophylla,Bright indirect,Well-draining moisture retentive,Water when top inch dry,60,80,Moderate to higher,Mildly toxic if ingested,Avoid hot dry drafts
