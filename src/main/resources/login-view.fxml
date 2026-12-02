@@ -1,0 +1,51 @@
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.terratrack.controller.LoginController"
+           styleClass="login-background">
+    <HBox alignment="CENTER" prefWidth="990" maxWidth="990"
+          prefHeight="610" maxHeight="610" styleClass="login-shell">
+
+        <VBox alignment="CENTER_LEFT" spacing="20" prefWidth="460" minWidth="460"
+              maxWidth="460" styleClass="login-feature-panel">
+            <Label text="✦  TERRATRACK" styleClass="login-eyebrow" />
+            <Region prefHeight="30" />
+            <Label text="A little care, a lot of growth."
+                   wrapText="true" prefWidth="364" minWidth="364" maxWidth="364"
+                   prefHeight="100" minHeight="100"
+                   styleClass="login-hero-title" />
+            <Region VBox.vgrow="ALWAYS" />
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="✿" styleClass="login-feature-icon" />
+                <Label text="Your personal plant-care companion"
+                       wrapText="true" prefWidth="310" maxWidth="310"
+                       styleClass="login-feature-footer" />
+            </HBox>
+        </VBox>
+
+        <VBox alignment="CENTER_LEFT" spacing="14" prefWidth="530" minWidth="530"
+              maxWidth="530" styleClass="login-form-panel">
+            <Label text="Welcome back!" styleClass="login-form-title" />
+            <Label text="Log in to your garden dashboard" styleClass="subtitle" />
+            <Region prefHeight="14" />
+            <Label text="USERNAME" styleClass="field-label" />
+            <TextField fx:id="username" promptText="Enter your username"
+                       maxWidth="Infinity" styleClass="login-input" />
+            <Label text="PASSWORD" styleClass="field-label" />
+            <PasswordField fx:id="password" promptText="Enter your password"
+                           onAction="#login" maxWidth="Infinity" styleClass="login-input" />
+            <Region prefHeight="8" />
+            <Button text="Log In  →" onAction="#login"
+                    maxWidth="Infinity" styleClass="primary,login-action" />
+            <Button text="Create an Account" onAction="#register"
+                    maxWidth="Infinity" styleClass="secondary-action" />
+            <Label fx:id="status" wrapText="true"
+                   prefWidth="438" minWidth="438" maxWidth="438"
+                   prefHeight="62" minHeight="62"
+                   styleClass="error" />
+            <Region VBox.vgrow="ALWAYS" />
+            <Label text="Grow something good today. 🌱" styleClass="login-bottom-note" />
+        </VBox>
+    </HBox>
+</StackPane>

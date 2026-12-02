@@ -1,0 +1,60 @@
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.terratrack.controller.HomeController"
+            styleClass="dashboard-root">
+    <left>
+        <VBox prefWidth="228" spacing="12" styleClass="sidebar">
+            <Label text="✿ TerraTrack" styleClass="sidebar-brand" />
+            <Label text="YOUR GREEN SPACE" styleClass="sidebar-section-label" />
+            <Label text="▦   My Garden" styleClass="sidebar-active-item" />
+            <Label text="Care for today, grow for tomorrow." wrapText="true" styleClass="sidebar-description" />
+            <Region VBox.vgrow="ALWAYS" />
+            <VBox spacing="10" styleClass="sidebar-tip">
+                <Label text="🌱  Plant tip" styleClass="sidebar-tip-title" />
+                <Label text="Check the soil before watering. Every plant has its own rhythm."
+                       wrapText="true" styleClass="sidebar-tip-copy" />
+            </VBox>
+            <Button text="Log Out" onAction="#logout" maxWidth="Infinity" styleClass="sidebar-logout" />
+        </VBox>
+    </left>
+    <center>
+        <VBox spacing="18" styleClass="dashboard-content">
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <VBox spacing="4">
+                    <Label text="My Garden" styleClass="dashboard-heading" />
+                    <Label text="A home for all your growing things" styleClass="subtitle" />
+                </VBox>
+                <Region HBox.hgrow="ALWAYS" />
+                <Label fx:id="welcome" styleClass="welcome-pill" />
+            </HBox>
+            <HBox spacing="14" alignment="CENTER_LEFT" styleClass="dashboard-banner">
+                <VBox spacing="7" HBox.hgrow="ALWAYS">
+                    <Label text="GOOD THINGS GROW HERE" styleClass="banner-eyebrow" />
+                    <Label text="Give your plants room to thrive." wrapText="true" styleClass="banner-heading" />
+                    <Label text="Browse your collection, update care notes, and log watering in one place."
+                           wrapText="true" styleClass="banner-description" />
+                </VBox>
+                <Label text="🌿" styleClass="banner-illustration" />
+            </HBox>
+            <VBox spacing="12" VBox.vgrow="ALWAYS" styleClass="collection-card">
+                <HBox alignment="CENTER_LEFT" spacing="12">
+                    <VBox spacing="4">
+                        <Label text="Your Plant Collection" styleClass="section-heading" />
+                        <Label text="Select a plant or double-click to open its details." styleClass="subtitle" />
+                    </VBox>
+                    <Region HBox.hgrow="ALWAYS" />
+                    <Button text="+ Add Plant" onAction="#addPlant" styleClass="primary" />
+                </HBox>
+                <TextField fx:id="search" promptText="⌕  Search plants by name..." styleClass="search-input" />
+                <ListView fx:id="plantList" VBox.vgrow="ALWAYS" styleClass="plant-list" />
+                <HBox spacing="10" alignment="CENTER_RIGHT">
+                    <Button text="Refresh" onAction="#loadPlants" styleClass="quiet-button" />
+                    <Button text="Open Selected  →" onAction="#openPlant" styleClass="primary" />
+                </HBox>
+            </VBox>
+            <Label text="TerraTrack  •  A greener everyday" styleClass="footer-note" />
+        </VBox>
+    </center>
+</BorderPane>
