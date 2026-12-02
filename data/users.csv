@@ -1,0 +1,4 @@
+user_id,username,password_hash
+eb380ffc-7b87-4d0a-87f4-e708a445fedc,abc123,pbkdf2:210000:qri4172sHnLnhBHyesUNdQ==:jlsJBwzVymkMQcaVhArVdA6y9W/zedrth9o4gfMhtTc=
+48e10505-ba3b-44ba-9b22-01c7d2a1bbd5,hola1234,pbkdf2:210000:0YF3FeYAm2Yv7AI8sfphRg==:aPm0Onp7WcsFjYOWrfavG2bsIU2t1wfA7YRd4BoAGj8=
+a17ced97-34eb-4dcd-8c6c-6df60496e019,test,pbkdf2:210000:OutDhHiJtgkTks4/8sScFQ==:2lt7LREmjy9LC6+igB8bB+dEQsh2DRzlsFurXhdxw0s=
