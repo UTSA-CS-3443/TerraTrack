@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?><?import javafx.scene.control.*?>
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.terratrack.controller.ReportController" styleClass="page" spacing="15"><Label text="Plant Condition Report" styleClass="heading"/><Label text="Condition"/><ComboBox fx:id="tag" prefWidth="320"/><Label text="Soil Moisture"/><ComboBox fx:id="moisture" prefWidth="320"/><Label text="Observations"/><TextArea fx:id="note" promptText="What do you notice about your plant?" prefRowCount="6"/><HBox spacing="12"><Button text="Save Report" onAction="#submitReport" styleClass="primary"/><Button text="Cancel" onAction="#cancel"/></HBox></VBox>
