@@ -147,3 +147,10 @@
     -fx-font-weight: bold;
 }
 .app-toast-warning .app-toast-icon { -fx-text-fill: #ad762c; }
+
+/* Plant care and weather information */
+.care-information {
+    -fx-font-size: 14px;
+    -fx-text-fill: #314b3b;
+    -fx-line-spacing: 5px;
+}

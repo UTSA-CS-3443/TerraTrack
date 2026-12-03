@@ -6,52 +6,109 @@
 
     <ScrollPane fitToWidth="true" StackPane.alignment="CENTER">
         <VBox styleClass="page" spacing="13">
+
             <HBox spacing="12" alignment="CENTER_LEFT">
                 <Button text="← My Plants" onAction="#back"/>
-                <Label fx:id="heading" text="Plant Details" styleClass="heading"/>
+                <Label fx:id="heading" text="Plant Details"
+                       styleClass="heading"/>
             </HBox>
 
             <GridPane hgap="12" vgap="12">
-                <Label text="Plant Name" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+
+                <Label text="Plant Name"
+                       GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+
                 <TextField fx:id="name" promptText="e.g. Kitchen Pothos"
                            GridPane.rowIndex="0" GridPane.columnIndex="1"/>
-                <Label text="Species" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
-                <TextField fx:id="speciesInput" promptText="Search or enter a species..."
-                           prefWidth="560" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
-                <Label text="Light" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+
+                <Label text="Species"
+                       GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+
+                <TextField fx:id="speciesInput"
+                           promptText="Search or enter a species..."
+                           prefWidth="560"
+                           GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Light"
+                       GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+
                 <ComboBox fx:id="sunlight" prefWidth="300"
                           GridPane.rowIndex="3" GridPane.columnIndex="1"/>
-                <Label text="Placement" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+
+                <Label text="Placement"
+                       GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+
                 <TextField fx:id="placement" promptText="Living room"
                            GridPane.rowIndex="4" GridPane.columnIndex="1"/>
-                <Label text="Notes" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+
+                <Label text="Notes"
+                       GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+
                 <TextArea fx:id="notes" prefRowCount="2"
                           GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
             </GridPane>
 
             <HBox spacing="10">
-                <Button text="Save Plant" onAction="#savePlant" styleClass="primary"/>
-                <Button text="Delete Plant" onAction="#deletePlant" styleClass="danger"/>
+                <Button text="Save Plant" onAction="#savePlant"
+                        styleClass="primary"/>
+
+                <Button text="Delete Plant" onAction="#deletePlant"
+                        styleClass="danger"/>
             </HBox>
 
             <Separator/>
-            <Label text="Care &amp; Weather" styleClass="heading"/>
-            <Label fx:id="weatherStatus" text="Checking weather..."/>
-            <Label fx:id="recommendation" wrapText="true"
+
+            <Label text="Plant Care" styleClass="heading"/>
+
+            <Label fx:id="recommendation"
+                   wrapText="true"
+                   maxWidth="Infinity"
+                   styleClass="care-information"
                    text="Save this plant to see recommendations."/>
-            <Label fx:id="lastWatered" text="No watering recorded"/>
-            <Button text="💧 Mark Watered" onAction="#markWatered" styleClass="primary"/>
 
             <Separator/>
+
+            <Label text="Local Weather" styleClass="heading"/>
+
+            <Label fx:id="weatherStatus"
+                   wrapText="true"
+                   styleClass="care-information"
+                   text="Checking weather..."/>
+
+            <Separator/>
+
             <Label text="Watering History" styleClass="heading"/>
-            <ListView fx:id="waterings" prefHeight="115"/>
-            <Label text="Condition Reports" styleClass="heading"/>
-            <ListView fx:id="reports" prefHeight="150"/>
-            <HBox spacing="10">
-                <Button text="New Report" onAction="#newReport" styleClass="primary"/>
-                <Button text="Edit Selected Report" onAction="#editReport"/>
-                <Button text="Delete Selected Report" onAction="#deleteReport"/>
+
+            <HBox spacing="15" alignment="CENTER_LEFT">
+                <Label fx:id="lastWatered" text="No watering recorded"/>
+
+                <Button text="Mark Watered"
+                        onAction="#markWatered"
+                        styleClass="primary"/>
             </HBox>
+
+            <ListView fx:id="waterings" prefHeight="180"/>
+
+            <Separator/>
+
+            <Label text="Condition Reports" styleClass="heading"/>
+
+            <ListView fx:id="reports" prefHeight="150"/>
+
+            <HBox spacing="10">
+                <Button text="New Report"
+                        onAction="#newReport"
+                        styleClass="primary"/>
+
+                <Button text="Edit Selected Report"
+                        onAction="#editReport"/>
+
+                <Button text="Delete Selected Report"
+                        onAction="#deleteReport"/>
+            </HBox>
+
         </VBox>
     </ScrollPane>
+
 </StackPane>

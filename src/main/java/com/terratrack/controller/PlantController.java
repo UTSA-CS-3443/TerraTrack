@@ -8,6 +8,7 @@ import javafx.fxml.FXML;
 import javafx.geometry.Side;
 import javafx.scene.control.*;
 import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 import java.util.*;
 
 public class PlantController {
@@ -36,6 +37,28 @@ public class PlantController {
  // Initializes form fields, loads plant data if editing, and starts weather fetch
  @FXML
  private void initialize() {
+  DateTimeFormatter formatter =
+          DateTimeFormatter.ofPattern("MMM d, yyyy - h:mm a", Locale.US);
+
+  waterings.setCellFactory(list -> new ListCell<WateringEvent>() {
+   @Override
+   protected void updateItem(WateringEvent event, boolean empty) {
+    super.updateItem(event, empty);
+
+    if (empty || event == null) {
+     setText(null);
+    } else {
+     String date = event.wateredAt().format(formatter);
+     String eventNotes = event.notes();
+
+     if (eventNotes == null || eventNotes.isBlank()) {
+      setText(date);
+     } else {
+      setText(date + "\n" + eventNotes);
+     }
+    }
+   }
+  });
   sunlight.getItems().setAll("Low indirect", "Medium indirect", "Bright indirect", "Direct sun");
   setupSpeciesSelector();
 
@@ -187,62 +210,91 @@ public class PlantController {
   MainApp.toastSuccess("Plant saved successfully!");
  }
 
- // Fetches weather on a background thread and updates the status label on the FX thread
+ // Fetches weather in the background and updates the weather label.
  private void loadWeather() {
   Thread thread = new Thread(() -> {
    WeatherData result = null;
+
    try {
     result = new WeatherClient().fetch();
    } catch (Exception e) {
     System.err.println("Weather unavailable: " + e.getMessage());
    }
+
    WeatherData finalResult = result;
+
    Platform.runLater(() -> {
     weather = finalResult;
+
     if (finalResult == null) {
      weatherStatus.setText("Weather unavailable (offline mode)");
     } else {
+     long celsius = Math.round(finalResult.temperatureC());
+     long fahrenheit = Math.round(
+             finalResult.temperatureC() * 9.0 / 5.0 + 32
+     );
+
      weatherStatus.setText(
-             "San Antonio outdoor weather: "
-                     + Math.round(finalResult.temperatureC())
-                     + "°C, humidity "
+             "San Antonio, TX\n"
+                     + "Outdoor temperature: " + celsius + "°C ("
+                     + fahrenheit + "°F)\n"
+                     + "Outdoor humidity: "
                      + Math.round(finalResult.humidityPercent()) + "%"
      );
     }
+
     showRecommendation();
    });
   });
+
   thread.setDaemon(true);
   thread.start();
  }
 
- // Reloads watering history, reports, and the last-watered label for the current plant
+ // Reloads watering history, reports, and the last-watered label.
  private void refresh() {
   Plant p = MainApp.selectedPlant;
+
   if (p == null) return;
-  waterings.getItems().setAll(MainApp.repository.getWaterings(p.plantId()));
-  reports.getItems().setAll(MainApp.repository.getReports(p.plantId()));
+
+  waterings.getItems().setAll(
+          MainApp.repository.getWaterings(p.plantId())
+  );
+
+  reports.getItems().setAll(
+          MainApp.repository.getReports(p.plantId())
+  );
+
   LocalDateTime last = p.getLastWatered(MainApp.repository);
+
+  DateTimeFormatter formatter =
+          DateTimeFormatter.ofPattern("MMMM d, yyyy", Locale.US);
+
   lastWatered.setText(last == null
           ? "Never watered"
-          : "Last watered: " + last.toLocalDate());
+          : "Last watered: " + last.format(formatter));
+
   showRecommendation();
  }
 
  // Shows a care recommendation or a custom-species fallback message
  private void showRecommendation() {
   Plant p = MainApp.selectedPlant;
+
   if (p == null) {
    recommendation.setText("Save this plant to see care recommendations.");
    return;
   }
+
   if (speciesIds.containsValue(p.careId())) {
    recommendation.setText(careService.suggestCare(p, weather).message());
   } else {
    String customName = p.careId();
+
    if (customName.startsWith(CUSTOM_PREFIX)) {
     customName = customName.substring(CUSTOM_PREFIX.length());
    }
+
    recommendation.setText(
            "Custom species: " + customName
                    + "\n\nThis species is not yet in the local care database. "

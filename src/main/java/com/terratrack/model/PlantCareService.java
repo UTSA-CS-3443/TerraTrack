@@ -2,10 +2,9 @@ package com.terratrack.model;
 
 import java.time.LocalDateTime;
 import java.util.HashMap;
-import java.util.Locale;
 import java.util.Map;
 
-// Generates plant care recommendations based on species, watering history, and weather.
+// Generates plant care recommendations based on species and weather.
 public class PlantCareService {
 
  // Provides access to stored plant data.
@@ -18,7 +17,6 @@ public class PlantCareService {
  public PlantCareService(PlantRepository repository) {
   this.repository = repository;
 
-  // Read the offline catalog once when the service is created.
   for (String[] row : repository.getCareReferences()) {
    if (row.length >= 11 && !row[0].isBlank()) {
     references.put(row[0].trim(), row);
@@ -26,54 +24,64 @@ public class PlantCareService {
   }
  }
 
- // Generates a personalized care recommendation for a plant.
+ // Generates a care recommendation for a plant.
  public CareRecommendation suggestCare(Plant plant, WeatherData weather) {
   String[] row = references.get(plant.careId());
   StringBuilder msg = new StringBuilder();
 
   if (row != null) {
-   msg.append(row[1]).append(" (").append(row[2]).append("). ");
-   msg.append("Light: ").append(row[3]).append(". ");
-   msg.append("Soil: ").append(row[4]).append(". ");
-   msg.append("Watering: ").append(row[5]).append(". ");
-   msg.append("Typical indoor temperature: ")
-           .append(row[6]).append("-").append(row[7]).append("°F. ");
-   msg.append("Humidity preference: ").append(row[8]).append(". ");
-   msg.append("Pet safety: ").append(row[9]).append(". ");
+   msg.append(row[1]).append("\n");
+   msg.append(row[2]).append("\n\n");
+
+   msg.append("Light: ").append(row[3]).append("\n");
+   msg.append("Soil: ").append(row[4]).append("\n");
+   msg.append("Watering: ").append(row[5]).append("\n");
+
+   msg.append("Indoor temperature: ")
+           .append(row[6]).append("-")
+           .append(row[7]).append("°F\n");
+
+   msg.append("Humidity preference: ")
+           .append(row[8]).append("\n");
+
+   msg.append("Pet safety: ")
+           .append(row[9]).append("\n");
 
    if (!row[10].isBlank()) {
-    msg.append("Care note: ").append(row[10]).append(". ");
+    msg.append("\nCare note: ").append(row[10]).append("\n");
    }
-  } else {
-   msg.append("Species-specific care information is unavailable. ")
-           .append("Check soil moisture before watering and monitor the plant's condition. ");
-  }
 
-  LocalDateTime last = plant.getLastWatered(repository);
-
-  if (last == null) {
-   msg.append("No watering has been recorded yet. ");
   } else {
-   msg.append("Last watered ").append(last.toLocalDate()).append(". ");
+   msg.append("Species-specific care information is unavailable.\n");
+   msg.append("Check soil moisture before watering and monitor ");
+   msg.append("the plant's condition.\n");
   }
 
   if (weather != null) {
    if (weather.isHot()) {
-    msg.append("Outdoor weather is hot; check the plant's actual indoor conditions. ");
+    msg.append("\nOutdoor weather is hot. ");
+    msg.append("Check the plant's actual indoor conditions.\n");
    }
 
    if (weather.humidityPercent() < 35) {
-    msg.append("Outdoor humidity is low; indoor humidity may differ. ");
+    msg.append("\nOutdoor humidity is low. ");
+    msg.append("Indoor humidity may differ.\n");
    }
   } else {
-   msg.append("Live weather unavailable; use indoor conditions and soil checks. ");
+   msg.append("\nLive weather unavailable. ");
+   msg.append("Use indoor conditions and soil checks.\n");
   }
 
-  return new CareRecommendation(msg.toString().trim(), LocalDateTime.now());
+  return new CareRecommendation(
+          msg.toString().trim(),
+          LocalDateTime.now()
+  );
  }
 
- // Checks whether a condition report was created within the last 24 hours.
+ // Checks whether a report was created within the last 24 hours.
  public boolean isReportFresh(PlantConditionReport report) {
-  return report.createdAt().isAfter(LocalDateTime.now().minusHours(24));
+  return report.createdAt().isAfter(
+          LocalDateTime.now().minusHours(24)
+  );
  }
 }
